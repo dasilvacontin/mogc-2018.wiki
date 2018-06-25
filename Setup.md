@@ -1,0 +1,2 @@
+- VSCode: https://code.visualstudio.com/
+- Create repo: https://github.com/new
