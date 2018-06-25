@@ -5,3 +5,5 @@ AABB collisions: https://gamedev.stackexchange.com/questions/586/what-is-the-fas
 artpluscode:
 http://dasilvacont.in/artpluscode/
 https://github.com/dasilvacontin/artpluscode
+
+ld canvas game: http://bluecodestudio.com/ld48-29/
