@@ -7,3 +7,5 @@ http://dasilvacont.in/artpluscode/
 https://github.com/dasilvacontin/artpluscode
 
 ld canvas game: http://bluecodestudio.com/ld48-29/
+
+dasilvacontin_mogc: https://www.twitch.tv/dasilvacontin_mogc/videos/all
