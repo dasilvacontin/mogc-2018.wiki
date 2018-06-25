@@ -1,2 +1,4 @@
-- VSCode: https://code.visualstudio.com/
+- VSCode: https://code.visualstudio.com
+- Si cometes el error de utilizar Windows, bajar Cmder: http://cmder.net o GitBash https://gitforwindows.org/
+- Al iniciar VSCode, actualizar Git si te lo pide
 - Create repo: https://github.com/new
