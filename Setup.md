@@ -1,4 +1,4 @@
 - VSCode: https://code.visualstudio.com
-- Si cometes el error de utilizar Windows, GitBash https://gitforwindows.org/
 - Al iniciar VSCode, actualizar Git si te lo pide
-- Create repo: https://github.com/new
+- Si utilizas Windows, GitBash https://gitforwindows.org/
+- Crear un repo para guardar los experimentos / progreso del curso: https://github.com/new
