@@ -21,4 +21,6 @@ Asynchronous lockstep (deterministic simulation with rollback): doesn’t wait t
 Client-side authority movement: player directly tells server the position of their character. 0 latency player movement.
 Lots of cheating. Server can limit the scope of out actions.
 
-Agreed input delay: 
+Agreed input delay
+
+http://dasilvacont.in/multiplayer-online-game-development-course/
