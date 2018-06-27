@@ -2,6 +2,8 @@ Welcome to the mogc-2018 wiki!
 
 AABB collisions: https://gamedev.stackexchange.com/questions/586/what-is-the-fastest-way-to-work-out-2d-bounding-box-intersection
 
+Spritesheets: https://github.com/dasilvacontin/Eximo.js
+
 artpluscode:
 http://dasilvacont.in/artpluscode/
 https://github.com/dasilvacontin/artpluscode
