@@ -1,0 +1,13 @@
+- http://surviv.io/
+- http://tagpro.koalabeast.com/
+- https://ag-drift.herokuapp.com/
+- https://agar.io/
+- http://diep.io/ 
+- RTS: real time strategy
+- Shooters
+- Bullethell
+- Platformers
+- Fighting
+- Racing
+- WarioWare (minijuegos)
+- MMO RPG
