@@ -17,3 +17,4 @@
 - Sports
 - Simulations/Sims/Tamagotchi/Themepark/RailroodTycoon
 - Roguelike
+- MOBA
