@@ -11,3 +11,9 @@
 - Racing
 - WarioWare (minijuegos)
 - MMO RPG
+- Tower Defence
+- Cards
+- Survival (PvP, PvE)
+- Sports
+- Simulations/Sims/Tamagotchi/Themepark/RailroodTycoon
+- Roguelike
