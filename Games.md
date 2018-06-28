@@ -18,3 +18,4 @@
 - Simulations/Sims/Tamagotchi/Themepark/RailroodTycoon
 - Roguelike
 - MOBA
+- Regular Human Basketball (machines with buttons inside doing things): https://powerhoof.itch.io/regular-human-basketball
