@@ -5,3 +5,14 @@ https://devcenter.heroku.com/articles/s3-upload-node#setting-up-the-app-side-nod
 
 - SQL database. Upon character log in / log out.
 https://devcenter.heroku.com/articles/heroku-postgresql#connecting-in-node-js
+
+# Audio:
+
+Howler.js: https://howlerjs.com/
+
+Use examples:
+- One shot:
+  - https://github.com/dasilvacontin/ag-drift/blob/master/src/client/ShipController.js#L13-L16
+  - https://github.com/dasilvacontin/ag-drift/blob/master/src/client/ShipController.js#L139
+- Background music:
+  - https://github.com/dasilvacontin/ag-drift/blob/master/src/client/index.js#L41-L45
