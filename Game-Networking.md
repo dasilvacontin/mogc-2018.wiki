@@ -40,6 +40,11 @@ Clock syncing: when calculating ping, server includes its clock value inside the
 
 Extrapolation / dead-reckoning: project entities into the present by extrapolating their last known data, or simulating the time passed since the last update. (Ping)
 
+
+### Lockstep
+
+![lockstep](https://github.com/dasilvacontin/mogc-2018/raw/master/slides/lockstep.png)
+
 Lockstep: deterministic simulation that is run on all clients, synced by broadcasting user input only (no need for sending state). Only advances when has turn action for all players. (anti-cheat: commits)
 - Needs reliability. But by default, the other wait if your turn action hasn’t been received
 
