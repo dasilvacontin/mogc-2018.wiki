@@ -23,11 +23,20 @@ When receiving state updates for your entities, re-simulate your game using the 
   - applying non-time dependent updates to the state for each input sent and not acknowledged
   - stepping the server state until your "present" (and your inputs are taken into account every time you step the state, since you've stored your sent inputs, and know at which point in time/"turn" you've produced them)
 - predict the state of the other entities
+
 You can choose whose entities' state you predict, and by how much (as to limit the amount of correction they can suffer)
 
 More info: http://www.gabrielgambetta.com/client-side-prediction-server-reconciliation.html
 
-Clock syncing using Cristian’s algorithm: when calculating ping, client gets timestamp from server
+## Ping and Clock syncing
+
+![ping approximation](https://github.com/dasilvacontin/mogc-2018/raw/master/slides/obtain-server-clock.png)
+
+Ping calculation: record timestamp, send ping, receive pong, calculate time since ping was sent (roundtrip time), and divide it by 2 to approximate the ping (one-way delay, ping).
+
+Clock syncing: when calculating ping, server includes its clock value inside the pong message. Upon receiving the pong message, the client can calculate the approximate current server clock value with the sum of the timestamp included in the message and the approximated ping value. Then it can calculate the approximate difference/delta between the server clock and its own clock. This difference can be applied to any server timestamp to obtain its equivalent value for its own clock.
+
+## Descriptions pending to enhance follow this point
 
 Extrapolation / dead-reckoning: project entities into the present by extrapolating their last known data, or simulating the time passed since the last update. (Ping)
 
