@@ -1,11 +1,29 @@
-Client-side prediction + Server Reconciliation: http://www.gabrielgambetta.com/client-side-prediction-server-reconciliation.html
+# Game Networking
 
-Client-side prediction: apply your own inputs, don’t wait for server confirmation
-(You see yourself in the future (or present), and the rest in the past)
-(No turns needed)
+## Glossary:
+
+- Stepping the game state: advancing the state by one tick
+- Prediction: given the state of an entity in the past, predict the state of an entity at a later point in time
+
+## Client-side prediction and Server Reconciliation
+
+### Client-side prediction
+![client-side prediction](https://github.com/dasilvacontin/mogc-2018/raw/master/slides/client-side-prediction.png)
+
+Client-side prediction (CSP): using the last state received from the server, predict the present state of entities, either your player or other things. Your player's prediction takes into account the input events that hadn't been seen/taken into account by the server when generating the last state you've received.
+- you can choose which entities you predict, and by how much you predict them (as to limit the amount of correction you can suffer)
+- if lacking
+
+### Server Reconciliation
+![csp + server reconciliation](https://github.com/dasilvacontin/mogc-2018/raw/master/slides/csp%2Bserver-reconciliation.png)
+
+CSP + Server reconciliation: when receiving state updates for your entities, re-simulate your game using the new "truth" / authoritative server state as a starting point. This can mean:
+- predict the present state of your player by re-simulating the time passed between the server state and your present.
 
 Server reconciliation: when getting state from server, reapply your own inputs, so that your position doesn’t visually get reset when sending bursts of inputs.
 (Server sends ack for last received input. Therefore, inputs come with a sequence number)(sequence number loops using modulo)
+
+http://www.gabrielgambetta.com/client-side-prediction-server-reconciliation.html
 
 Clock syncing using Cristian’s algorithm: when calculating ping, client gets timestamp from server
 
