@@ -3,27 +3,29 @@
 ## Glossary:
 
 - Stepping the game state: advancing the state by one tick
-- Prediction: given the state of an entity in the past, predict the state of an entity at a later point in time
+- Prediction: given the state of an entity in the past, predict the state of an entity at a later point in time. Prediction can be done e.g. by:
+  - extrapolating the entity's properties (e.g. `x` and `y`) by using a simple projection (e.g. `pos' = pos + v*deltaTime`)
+  - generate a predicted state by stepping the state received from the server until it reaches your client's "present"
 
 ## Client-side prediction and Server Reconciliation
 
-### Client-side prediction
+### Client-side prediction (CSP)
 ![client-side prediction](https://github.com/dasilvacontin/mogc-2018/raw/master/slides/client-side-prediction.png)
 
-Client-side prediction (CSP): using the last state received from the server, predict the present state of entities, either your player or other things. Your player's prediction takes into account the input events that hadn't been seen/taken into account by the server when generating the last state you've received.
-- you can choose which entities you predict, and by how much you predict them (as to limit the amount of correction you can suffer)
-- if lacking
+On the client, when sending an input, instead of waiting for confirmation by the server, apply it directly to the game state and let it affect things.
+- **Problem**: when sending bursts of updates that affect the same properties, the confirmations / new state from the server overwrites the effects of any inputs that hadn't been seen by the server at the point that the confirmation / new state was generated. Solution: use Server Reconciliation.
 
 ### Server Reconciliation
 ![csp + server reconciliation](https://github.com/dasilvacontin/mogc-2018/raw/master/slides/csp%2Bserver-reconciliation.png)
 
 CSP + Server reconciliation: when receiving state updates for your entities, re-simulate your game using the new "truth" / authoritative server state as a starting point. This can mean:
-- predict the present state of your player by re-simulating the time passed between the server state and your present.
+- predict the present state of your player by re-simulating the time passed between the received server state and your client's present. (this typically means re-applying any inputs not taken into account / seen by the server when it generated the last state you've received, either by
+  - applying non-time dependent updates to the state for each input sent and not acknowledged
+  - stepping the server state until your "present" (and your inputs are taken into account every time you step the state, since you've stored your sent inputs, and know at which point in time/"turn" you've produced them)
+- predict the state of the other entities
+You can choose whose entities' state you predict, and by how much (as to limit the amount of correction they can suffer)
 
-Server reconciliation: when getting state from server, reapply your own inputs, so that your position doesn’t visually get reset when sending bursts of inputs.
-(Server sends ack for last received input. Therefore, inputs come with a sequence number)(sequence number loops using modulo)
-
-http://www.gabrielgambetta.com/client-side-prediction-server-reconciliation.html
+More info: http://www.gabrielgambetta.com/client-side-prediction-server-reconciliation.html
 
 Clock syncing using Cristian’s algorithm: when calculating ping, client gets timestamp from server
 
