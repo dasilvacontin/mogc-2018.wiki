@@ -54,6 +54,7 @@ Asynchronous lockstep (deterministic simulation with rollback): doesn’t wait t
 Client-side authority movement: player directly tells server the position of their character. 0 latency player movement.
 Lots of cheating. Server can limit the scope of the actions to mitigate damage/hacking.
 Collisions can be problematic.
+
 ![PUBG car collision](https://media1.tenor.com/images/a4e0d66ebc9380235c8a4e7e4aff85f1/tenor.gif?itemid=8969471)
 
 ### Lag compensation for shooting / instant-proyectiles
