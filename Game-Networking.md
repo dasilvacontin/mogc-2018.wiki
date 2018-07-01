@@ -18,7 +18,7 @@ On the client, when sending an input, instead of waiting for confirmation by the
 ### Server Reconciliation
 ![csp + server reconciliation](https://github.com/dasilvacontin/mogc-2018/raw/master/slides/csp%2Bserver-reconciliation.png)
 
-CSP + Server reconciliation: when receiving state updates for your entities, re-simulate your game using the new "truth" / authoritative server state as a starting point. This can mean:
+When receiving state updates for your entities, re-simulate your game using the new "truth" / authoritative server state as a starting point. This can mean:
 - predict the present state of your player by re-simulating the time passed between the received server state and your client's present. (this typically means re-applying any inputs not taken into account / seen by the server when it generated the last state you've received, either by
   - applying non-time dependent updates to the state for each input sent and not acknowledged
   - stepping the server state until your "present" (and your inputs are taken into account every time you step the state, since you've stored your sent inputs, and know at which point in time/"turn" you've produced them)
