@@ -1,14 +1,18 @@
-Welcome to the mogc-2018 wiki!
+Class session replays: https://www.twitch.tv/dasilvacontin_mogc
+
+## Inspector
+
+ReadMe / instructions: https://github.com/dasilvacontin/mog-inspector
+App link: http://dasilvacont.in/mog-inspector/
 
 ## Spritesheets
+
 - Spritesheet Library: https://github.com/dasilvacontin/Eximo.js
 - Kenney: https://kenney.nl/assets/
 - TexturePacker: https://www.codeandweb.com/texturepacker
 
-artpluscode:
-http://dasilvacont.in/artpluscode/
-https://github.com/dasilvacontin/artpluscode
+## canvas experiments (artpluscode)
 
-ld canvas game: http://bluecodestudio.com/ld48-29/
-
-dasilvacontin_mogc: https://www.twitch.tv/dasilvacontin_mogc/videos/all
+- Art wall: http://dasilvacont.in/artpluscode/
+- Source: https://github.com/dasilvacontin/artpluscode
+- ld canvas game: http://bluecodestudio.com/ld48-29/
