@@ -22,5 +22,6 @@ Controles:
 - A/D: Side boosters
 - S: boost 
 
+Algoritmo: simulation determinista sincronizada mediante broadcast de eventos. Con rollback en el servidor.
 
 
