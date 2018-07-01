@@ -47,10 +47,23 @@ Asynchronous lockstep (deterministic simulation with rollback): doesn’t wait t
 - Sending turn actions to the the server needs reliability
 - Only needs reliability from server-> client in case we are synced through turn actions; if using states, no need for reliability, since we can afford to lose them
 
-Client-side authority movement: player directly tells server the position of their character. 0 latency player movement.
-Lots of cheating. Server can limit the scope of the actions.
-PUBG car collision: https://tenor.com/view/pubg-physics-car-collision-funny-gif-8969471
+### Client-side authority
 
-Agreed input delay
+![client-side authority](https://github.com/dasilvacontin/mogc-2018/raw/master/slides/client-side-authority.png)
+
+Client-side authority movement: player directly tells server the position of their character. 0 latency player movement.
+Lots of cheating. Server can limit the scope of the actions to mitigate damage/hacking.
+Collisions can be problematic.
+![PUBG car collision](https://media1.tenor.com/images/a4e0d66ebc9380235c8a4e7e4aff85f1/tenor.gif?itemid=8969471)
+
+### Lag compensation for shooting / instant-proyectiles
+
+![lag compensation](https://github.com/dasilvacontin/mogc-2018/raw/master/slides/lag-compensation.png)
+
+### Agreed input delay
+
+![agreed input delay](https://github.com/dasilvacontin/mogc-2018/raw/master/slides/agreed-input-delay.png)
+
+
 
 http://dasilvacont.in/multiplayer-online-game-development-course/
