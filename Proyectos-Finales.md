@@ -2,8 +2,7 @@
 
 ## Naves (?), by [@lenaff8](https://twitter.com/lenaff8)
 
-[gif]
-(https://github.com/lenaff8/Node/blob/master/Gaem/naves.gif)
+![screenshot o gif](https://github.com/lenaff8/Node/blob/master/Gaem/naves.gif)
 
 [Heroku Link](http://gaemnaves.herokuapp.com/) • [GitHub Repo](https://github.com/lenaff8/Node/tree/master/Gaem)
 
