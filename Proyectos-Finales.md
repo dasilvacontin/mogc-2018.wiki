@@ -14,6 +14,21 @@ Controles:
 
 Algoritmo: El cliente envía los inputs al servidor, éste calcula la siguiente posición y la envía de nuevo a los clientes para renderizar los objetos en las nuevas posiciones. WIP: Client-side prediction and Server Reconciliation.
 
+## Fatheroes, by [@aslogd](https://twitter.com/aslogd)
+
+![screenshot o gif](https://raw.githubusercontent.com/AsLogd/multiplayer/master/fatheroes.png)
+
+[Heroku Link](https://fatheroes.herokuapp.com/) • [GitHub Repo](https://github.com/aslogd/multiplayer)
+
+Descripción: Juego lucha tipo brawler
+
+Controles:
+- W: saltar
+- A/D: Mover izquierda derecha
+- S: Descenso rápido 
+
+Algoritmo: Server-side authority. Los clientes envían inputs al servidor, y éste se encarga de simular el juego y enviar los estados confirmados
+
 ## Juego 2
 
 etc
