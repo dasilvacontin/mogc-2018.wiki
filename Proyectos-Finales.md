@@ -29,6 +29,16 @@ Controles:
 
 Algoritmo: Server-side authority. Los clientes envían inputs al servidor, y éste se encarga de simular el juego y enviar los estados confirmados
 
+## Multi-server map, by [@ofpau](https://github.com/ofpau)
+
+[GitHub Repo](https://github.com/ofpau/mog-map/)
+
+Descripción: Mapa de un mundo con diferentes servers por zonas o sectores geográficos.
+
+Controles:
+- W/A/S/D: Mover Up, Left, Down, Right
+
+
 ## Juego 2
 
 etc
