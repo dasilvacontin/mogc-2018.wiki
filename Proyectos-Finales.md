@@ -1,6 +1,19 @@
 # Lista de juegos
 
-## Juego 1
+## Naves (?), by [@lenaff8](https://twitter.com/lenaff8)
+
+![screenshot o gif]
+(https://github.com/lenaff8/Node/blob/master/Gaem/naves.gif)
+
+[Heroku Link](http://gaemnaves.herokuapp.com/) • [GitHub Repo](https://github.com/lenaff8/Node/tree/master/Gaem)
+
+Descripción: Bullet Hell PvE y PvP.
+
+Controles:
+- WASD: Movimiento
+- L Click: Disparo
+
+Algoritmo: El cliente envía los inputs al servidor, éste calcula la siguiente posición y la envía de nuevo a los clientes para renderizar los objetos en las nuevas posiciones. WIP: Client-side prediction and Server Reconciliation.
 
 ## Juego 2
 
